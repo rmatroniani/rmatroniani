@@ -54,6 +54,21 @@ I am a **Materials Engineer holding a PhD** from the *University of São Paulo (
 
 ---
 
+### 📊 GitHub Activity & Stats
+
+<div align="center">
+
+<a href="https://github.com/rmatroniani">
+  <img src="https://github-readme-stats.vercel.app/api?username=rmatroniani&show_icons=true&theme=tokyonight&hide_border=true" alt="Renato's GitHub Stats" />
+</a>
+<a href="https://github.com/rmatroniani">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmatroniani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</a>
+
+</div>
+
+---
+
 ### 🤝 Let's Connect
 
 <div align="center">
