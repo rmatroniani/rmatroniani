@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Renato Matroniani, PhD 👋
+# Hi there, I'm Renato Matroniani 👋
 ### R&D Engineering Leader | Advanced Polymers, Nanomaterials & Industrial Scale-Up
 **University Professor & Academic Head | Software, Data & STEM Education**
 
